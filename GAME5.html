@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Colors Game</title>
+  <link rel="stylesheet" href="GAME5.css">
+</head>
+<body>
+  <audio id="winSound" src="brass-fanfare-with-timpani-and-winchimes-reverberated-146260.mp3"></audio>
+  <audio id="loseSound" src="duck-quack-112941.mp3"></audio>
+
+  <h1>Start Now</h1>
+  <div id="instruction">Where Is The Right Color</div>
+
+  <div class="squares">
+    
+    <div class="square" data-color="Red"><img src="rouge.jpg" alt="Red"></div>
+    <div class="square" data-color="Bleu"><img src="bleu.jpg" alt="Bleu"></div>
+    <div class="square" data-color="Green"><img src="vert.jpg" alt="Green"></div>
+    <div class="square" data-color="Jaune"><img src="jaune.jpg" alt="Jaune"></div>
+    <div class="square" data-color="Orange"><img src="oran.jpg" alt="Orange"></div>
+    <div class="square" data-color="Purple"><img src="violet.jpg" alt="Purple"></div>
+  </div>
+
+  <div id="result"></div>
+  <button id="reset">Replay</button>
+  <audio src=""></audio>
+<button onclick="goHome()" class="back-btn">⬅ Back</button>
+
+  <script src="GAME5.js"></script>
+
+</body>
+</html>

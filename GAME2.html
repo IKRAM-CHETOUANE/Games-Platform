@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Word Scramble Game</title>
+    <link rel="stylesheet" href="GAME2.css">
+<body>
+
+    <div class="game-container">
+        <h2>Word Scramble Game</h2>
+        <div class="scramble-word" id="scramble"></div>
+
+        <input type="text" id="answer" placeholder="Write the correct word">
+
+        <br>
+        <button onclick="checkAnswer()">Check</button>
+        <button onclick="newWord()">NewWord</button>
+
+        <div class="result" id="result"></div>
+    </div>
+    <button onclick="goHome()" class="back-btn">⬅ Back</button>
+
+
+<script src="GAME2.js"></script>
+
+</body>
+</html>
